@@ -759,7 +759,7 @@ export default function App() {
                 See what I’ve built <span className="arrow">↓</span>
               </a>
 
-              <ExternalLink href="https://github.com/Dev-Venom">
+              <ExternalLink href="https://github.com/0xKumara">
                 GitHub
               </ExternalLink>
             </div>
